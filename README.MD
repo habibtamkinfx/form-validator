@@ -1,6 +1,23 @@
 # 🧾 Form Validation (Vanilla JavaScript)
 
-A clean **Form Validation project** built with **Vanilla JavaScript** using real-time validation and structured validation functions.
+![Status](https://img.shields.io/badge/status-active-success)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-yellow)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
+A simple and interactive form validation project built using **Vanilla JavaScript**.
+It includes real-time validation, user-friendly error messages, and clean UI feedback for a better user experience.
+
+---
+
+## 🌐 Live Demo
+
+👉 Coming Soon...
+
+---
+
+## 📸 Preview
+
+![App Preview](./assets/preview.png)
 
 ---
 
@@ -18,15 +35,13 @@ A clean **Form Validation project** built with **Vanilla JavaScript** using real
 
 ## 🧠 Validation Logic
 
-This project uses **function-based validation system**:
+The validation system is built using reusable functions:
 
-Each input is validated using dedicated functions:
-
-- `checkRequired()` → checks empty fields
-- `checkLength()` → checks min & max length
-- `checkEmail()` → validates email format
-- `checkPasswordMatch()` → compares passwords
-- `validateField()` → handles real-time validation
+- `checkRequired()` → Validates empty fields
+- `checkLength()` → Ensures min/max character limits
+- `checkEmail()` → Validates email format using Regex
+- `checkPasswordMatch()` → Ensures passwords match
+- `validateField()` → Handles real-time validation logic
 
 ---
 
@@ -34,21 +49,21 @@ Each input is validated using dedicated functions:
 
 ### 🔹 1. Real-time validation
 
-Each input listens to `input` event:
+Each input listens to the `input` event:
 
-```id="rt1"
+```js
 input.addEventListener('input', function () {
   validateField(input);
 });
 ```
 
-👉 When user types → validation runs instantly
+👉 When the user types, validation runs instantly.
 
 ---
 
 ### 🔹 2. Submit validation flow
 
-```id="rt2"
+```js
 form.addEventListener('submit', function (e) {
   e.preventDefault();
 });
@@ -61,16 +76,16 @@ Validation steps:
 3. Validate email format
 4. Validate password length
 5. Check password match
-6. If all valid → show success
+6. If all valid → show success message
 
 ---
 
 ### 🔹 3. UI Feedback System
 
-- `showError()` → adds `.error` class + message
-- `showSuccess()` → adds `.success` class
+- `showError()` → Adds `.error` class and shows message
+- `showSuccess()` → Adds `.success` class
 
-```id="rt3"
+```js
 formGroup.className = 'form-group error';
 formGroup.className = 'form-group success';
 ```
@@ -79,12 +94,14 @@ formGroup.className = 'form-group success';
 
 ## 📁 Project Structure
 
-```id="rt4"
+```bash
 project/
 │
 ├── index.html
 ├── style.css
-└── script.js
+├── script.js
+└── assets/
+    └── preview.png
 ```
 
 ---
@@ -103,17 +120,18 @@ project/
 - Event Handling (`input`, `submit`)
 - Form Validation Logic
 - Clean Function-based Structure
-- Real-time UX
+- Real-time User Experience (UX)
 
 ---
 
 ## ⚙️ Run Locally
 
-```id="rt5"
+```bash
 git clone https://github.com/habibtamkinfx/form-validation.git
 cd form-validation
-open index.html
 ```
+
+👉 Open `index.html` in your browser
 
 ---
 
@@ -136,7 +154,7 @@ open index.html
 
 If you like this project:
 
-- ⭐ Star the repo
+- ⭐ Star the repository
 - 🍴 Fork it
 - 🛠️ Improve it
 
